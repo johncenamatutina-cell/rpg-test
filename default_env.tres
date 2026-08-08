@@ -1,0 +1,4 @@
+[gd_resource type="Environment"]
+
+background_mode = 2
+background_color = Color( 0.1, 0.12, 0.15, 1 )

@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>2D RPG Starter — Project Dashboard</title>
+  <style>
+    body{font-family:system-ui,-apple-system,Segoe UI,Roboto,Helvetica,Arial;margin:24px;color:#111}
+    header{display:flex;align-items:center;gap:12px}
+    button{padding:8px 12px;margin:6px}
+    pre{background:#f6f8fa;padding:12px;border-radius:6px;overflow:auto}
+    .msg{color:green;margin-left:8px}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>2D RPG Starter — Dashboard</h1>
+  </header>
+
+  <section>
+    <h2>Quick Actions</h2>
+    <button id="copy-gen">Copy icon generator command</button>
+    <button id="generate">Generate icons (server)</button>
+    <button id="open-readme">Open README</button>
+    <span id="status" class="msg"></span>
+  </section>
+
+  <section>
+    <h2>Useful Commands</h2>
+    <p>Install Python deps and generate placeholder icons:</p>
+    <pre id="commands">pip install -r requirements.txt
+python tools/generate_icons.py</pre>
+  </section>
+
+  <section>
+    <h2>Controls & Notes</h2>
+    <ul>
+      <li>Move: <strong>W/A/S/D</strong> or Arrows</li>
+      <li>Interact: <strong>E</strong></li>
+      <li>Quick slots: <strong>1–5</strong> (Right-click to use)</li>
+      <li>Inventory toggle: <strong>T</strong>, Drop: <strong>Q</strong></li>
+    </ul>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>

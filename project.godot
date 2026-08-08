@@ -1,0 +1,24 @@
+; Engine configuration file.
+; Safe for Godot 4.x.
+config_version=5
+
+[application]
+config/name="2D RPG Starter"
+config/description="A simple Godot 4 starter project for a 2D RPG."
+run/main_scene="res://scenes/main.tscn"
+config/icon=""
+config/environment="res://default_env.tres"
+config/usage=2
+config/locale="en"
+
+[display/window]
+size/width=1280
+size/height=720
+size/test_width=1280
+size/test_height=720
+mode="windowed"
+resizable=true
+title="2D RPG Starter"
+
+[rendering/quality]
+driver/initial_backend="GLES3"
